@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:cards="clr-namespace:MauiAppTeste1.Views.Cards"
+             x:Class="MauiAppTeste1.Views.Dashboards.AlunosPage"
+             BackgroundColor="#F9FAFB"
+             Title="Número de Alunos">
+
+
+      
+
+        <!-- Layout principal -->
+        <ScrollView>
+            <VerticalStackLayout Padding="20" Spacing="20">
+
+                <!-- 🟣 TÍTULO DA SEÇÃO (usa TextoTituloSecao) -->
+                <Label Text="Alunos"
+                   Style="{StaticResource TextoTituloSecao}" />
+
+                    <!-- Card Pequeno -->
+                <cards:CardPequeno
+                Titulo="Educação Basica"
+                Numero="500"
+                Indicador="+0.1%"
+                Icone="icone_alunos.png" /> 
+
+
+        </VerticalStackLayout>
+        </ScrollView>
+  
+
+</ContentPage>
+
